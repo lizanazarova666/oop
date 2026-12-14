@@ -1,0 +1,13 @@
+{
+  "departments": [
+    {"code": 1, "name": "IT-отдел", "employee_count": 10},
+    {"code": 2, "name": "HR-отдел", "employee_count": 5}
+  ],
+  "expenseTypes": [
+    {"code": 1, "name": "Канцтовары", "description": "Бумага, ручки", "limit_val": 5000},
+    {"code": 2, "name": "Кофе", "description": "Для кухни", "limit_val": 2000}
+  ],
+  "expenses": [
+    {"code": 1, "name": "Бумага А4", "department_code": 1, "expenseType_code": 1, "amount": 2000, "date": "2023-10-05"}
+  ]
+}
