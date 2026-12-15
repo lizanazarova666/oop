@@ -1,3 +1,6 @@
+import sys
+sys.path.append('../расходы1')
+
 from library import library
 from dataJSON import dataJSON
 
